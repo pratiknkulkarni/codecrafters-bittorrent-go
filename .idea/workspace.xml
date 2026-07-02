@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f3a49d3d-f441-47f8-bcf4-fa2b3bd5e812" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/main.go" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.go" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="GOROOT" url="file:///usr/local/go" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000523135197" />
+      <entry key="MS500" value="1.0462953988150145" />
+      <entry key="S2" value="1.9605392913124" />
+      <entry key="S5" value="3.030767246427091" />
+      <entry key="S10" value="4.31167593200345" />
+      <entry key="S30" value="8.725326395237039" />
+      <entry key="S60" value="13.107009620191185" />
+      <entry key="M2" value="19.270590835929422" />
+      <entry key="M5" value="33.28410422375396" />
+      <entry key="M10" value="47.223839457917734" />
+      <entry key="M15" value="54.670165329854484" />
+      <entry key="M30" value="64.33938859241707" />
+      <entry key="H1" value="70.23785735346985" />
+      <entry key="H2" value="73.50270637808421" />
+      <entry key="H4" value="75.22119286519622" />
+      <entry key="D1" value="76.69924589072" />
+      <entry key="W1" value="76.95692886407993" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.9989898708459495E-49" />
+      <entry key="MS500" value="1.9742175118494196E-10" />
+      <entry key="S2" value="0.003769395495579547" />
+      <entry key="S5" value="0.12759765081232805" />
+      <entry key="S10" value="0.5540762879462995" />
+      <entry key="S30" value="2.195116084025329" />
+      <entry key="S60" value="3.8334200603854685" />
+      <entry key="M2" value="5.83111128707749" />
+      <entry key="M5" value="9.467462982277594" />
+      <entry key="M10" value="12.844306081928195" />
+      <entry key="M15" value="14.634463345410964" />
+      <entry key="M30" value="16.95700600960908" />
+      <entry key="H1" value="18.37424005318459" />
+      <entry key="H2" value="19.15902412270315" />
+      <entry key="H4" value="19.572216450313785" />
+      <entry key="D1" value="19.927665523657037" />
+      <entry key="W1" value="19.9896407838305" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.004100455944431034" />
+      <entry key="MS500" value="0.35239131680218994" />
+      <entry key="S2" value="1.5850927322634039" />
+      <entry key="S5" value="2.9272421484451923" />
+      <entry key="S10" value="4.686170422385588" />
+      <entry key="S30" value="10.785406653470112" />
+      <entry key="S60" value="16.837297128531475" />
+      <entry key="M2" value="25.027887702988643" />
+      <entry key="M5" value="42.70485363951483" />
+      <entry key="M10" value="60.036807532481944" />
+      <entry key="M15" value="69.28093766900055" />
+      <entry key="M30" value="81.28274252002005" />
+      <entry key="H1" value="88.60472227891715" />
+      <entry key="H2" value="92.65789120715316" />
+      <entry key="H4" value="94.79144976472344" />
+      <entry key="D1" value="96.6265791047883" />
+      <entry key="W1" value="96.94652203273752" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3FwzBfHHDtjuCYCKACdbyJryKQa" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.GoLinterPluginOnboardingV2": "true",
+    "RunOnceActivity.GoLinterPluginStorageMigration": "true",
+    "RunOnceActivity.GoPerformanceToolWindowEnableInLayout": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.go.analysis.ui.options.defaults": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.go.modules.go.list.on.any.changes.was.set": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "go.sdk.automatically.set": "true",
+    "last_opened_file_path": "/home/pnkulkarni",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="go build github.com/codecrafters-io/bittorrent-starter-go/app" type="GoApplicationRunConfiguration" factoryName="Go Application" nameIsGenerated="true">
+      <module name="codecrafters-bittorrent-go" />
+      <working_directory value="$PROJECT_DIR$" />
+      <kind value="PACKAGE" />
+      <package value="github.com/codecrafters-io/bittorrent-starter-go/app" />
+      <directory value="$PROJECT_DIR$" />
+      <auto_managed_config_id value="$PROJECT_DIR$/app" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-gosdk-63c95d513abe-488bed5e7f5e-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-262.8377.37" />
+        <option value="bundled-js-predefined-d6986cc7102b-24ccedb99027-JavaScript-GO-262.8377.37" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f3a49d3d-f441-47f8-bcf4-fa2b3bd5e812" name="Changes" comment="" />
+      <created>1783000785661</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783000785661</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

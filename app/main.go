@@ -33,29 +33,35 @@ func decodeBencode(bencodedString string) (interface{}, error) {
 			return "", err
 		}
 
-		return bencodedString[firstColonIndex+1 : firstColonIndex+1+length], nil
-	} else {
-		return "", fmt.Errorf("Only strings are supported at the moment")
+		jsonOutput, err := json.Marshal(bencodedString[firstColonIndex+1 : firstColonIndex+1+length])
+
+		if err != nil {
+			return "", err
+		}
+
+		return string(jsonOutput), nil
+	} else if bencodedString[0] == 'i' && bencodedString[len(bencodedString)-1] == 'e' {
+		encoded := bencodedString[1 : len(bencodedString)-1]
+		return encoded, nil
 	}
+
+	return "", nil
 }
 
 func main() {
-	// You can use print statements as follows for debugging, they'll be visible when running tests.
-	fmt.Fprintln(os.Stderr, "Logs from your program will appear here!")
-
 	command := os.Args[1]
 
 	if command == "decode" {
 		bencodedValue := os.Args[2]
-		//
 		decoded, err := decodeBencode(bencodedValue)
 		if err != nil {
 			fmt.Println(err)
 			return
 		}
+		fmt.Println(decoded)
 
-		jsonOutput, _ := json.Marshal(decoded)
-		fmt.Println(string(jsonOutput))
+		//jsonOutput, _ := json.Marshal(decoded)
+		//fmt.Println(string(jsonOutput))
 	} else {
 		fmt.Println("Unknown command: " + command)
 		os.Exit(1)
